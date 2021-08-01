@@ -5,3 +5,10 @@
 * [Floating Point Guide](https://floating-point-gui.de/basic/) 
 * [CSS Tricks: Dark Mode](https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/#toggling-themes)
 * [Create Darklight or Custome Color Scheme](https://designdrastic.com/tutorial/create-a-darklight-or-custom-color-theme-using-css-and-javascript)
+***
+**07/31/2021:** Learned about using data attributes in HTML to select using js. Learning about SASS forward and use. Also learned that if I am using the VSCode SASS compiler I still need to use import. Learned that putting $ at the end of certain variables in Js allows you to use them without conflicting with other JS variables.
+
+**References**
+[Building a Calculator with JavaScript for Beginners](https://www.section.io/engineering-education/building-a-calculator-a-javascript-project-for-beginners/)
+
+***
