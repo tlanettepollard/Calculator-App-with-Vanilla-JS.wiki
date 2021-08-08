@@ -15,3 +15,9 @@ Learned about using data attributes in HTML to select using js. Learning about S
 
 ***
 ### 08/01/2021:
+My theme switcher worked and I was able to use SASS variables for dark mode and themes. 
+[Dark Mode with Sass and CSS Variables](https://dev.to/zetareticoli/dark-mode-with-sass-and-css-variables-4f9b)
+Now I am working on the calculator function with js. Used a switch statement for theme js and for key addEventListener. Working on the keypad. Referring to an earlier resource for setting up the keypad grid. No matter how many times that I use CSS grid, I still have to refer to examples. 
+
+**References**
+* [CSS Grid Calculator](https://freshman.tech/css-grid-calculator/)
