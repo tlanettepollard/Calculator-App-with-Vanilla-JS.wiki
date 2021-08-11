@@ -1,4 +1,4 @@
-### 07/30/2021: 
+### 07/30/2021 
 I used the references below to organize and design my calculator. I looked at an article on dev.to and one on freeCodeCamp. This one went over the design in detail.
  
 **References**
@@ -7,14 +7,14 @@ I used the references below to organize and design my calculator. I looked at an
 * [CSS Tricks: Dark Mode](https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/#toggling-themes)
 * [Create Darklight or Custome Color Scheme](https://designdrastic.com/tutorial/create-a-darklight-or-custom-color-theme-using-css-and-javascript)
 ***
-### 07/31/2021: 
+### 07/31/2021 
 Learned about using data attributes in HTML to select using js. Learning about SASS forward and use. Also learned that if I am using the VSCode SASS compiler I still need to use import. Learned that putting $ at the end of certain variables in Js allows you to use them without conflicting with other JS variables.
 
 **References**
 * [Building a Calculator with JavaScript for Beginners](https://www.section.io/engineering-education/building-a-calculator-a-javascript-project-for-beginners/)
 
 ***
-### 08/01/2021:
+### 08/01/2021
 My theme switcher worked and I was able to use SASS variables for dark mode and themes. 
 [Dark Mode with Sass and CSS Variables](https://dev.to/zetareticoli/dark-mode-with-sass-and-css-variables-4f9b)
 Now I am working on the calculator function with js. Used a switch statement for theme js and for key addEventListener. Working on the keypad. Referring to an earlier resource for setting up the keypad grid. No matter how many times that I use CSS grid, I still have to refer to examples. 
@@ -23,22 +23,22 @@ Now I am working on the calculator function with js. Used a switch statement for
 * [CSS Grid Calculator](https://freshman.tech/css-grid-calculator/)
 
 ***
-### 08/02/2021:
+### 08/02/2021
 Today I am focusing on styling the calculator header and keypad. Still learning how to work with z-index, position, and opacity. The toggle-switch label was made with a z-index of 5. The input was had an absolute position and opacity of 0. 
 
 ***
-### 08/03/2021: 
+### 08/03/2021 
 Forgot to add that I used CSS grid to help position the keys and the reset/equal button. 
 
 **References** 
 * [CSS Grid Calculator](https://freshman.tech/css-grid-calculator/)
 
 ***
-### 08/08/2021:
+### 08/08/2021
 Today I'm going through and adjusting the sizing on the calculator. I've been reading articles about using relative units to add responsive styling to the webpage. I added the active and hover states to the keypad buttons. My next task is to add a function to place a comma in the input number according to place value. 
 
 ***
-### 08/09/2021:
+### 08/09/2021
 I tried to research how to add a function to place commas in my input number. I wasn't understanding how to refactor my code to add the function, so I started a new script file. I followed a tutorial by Web Dev Simplified. 
 
 Resources: 
@@ -46,7 +46,7 @@ Resources:
 [Vanilla JavaScript Calculator](https://github.com/WebDevSimplified/Vanilla-JavaScript-Calculator/blob/master/index.html)
 
 ***
-### 08/10/2021: 
+### 08/10/2021 
 My numbers were not showing up on the display. I found a solution on Stack Overflow. Initially, the display div was being set to the array for the buttons, not the innerHTML for the button. 
 
 Resources:
