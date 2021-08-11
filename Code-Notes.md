@@ -53,3 +53,7 @@ Resources:
 [Stack Overflow](https://stackoverflow.com/questions/53089348/javascript-dom-calculator-display-digits-on-a-screen)
 
 ***
+### 08/11/2021
+Day 2 of working on my new JS file for the calculator. I made functions for each operation and function key. I ended up using innerText and it worked well. I'm learning more about how to organize my code especially my functions. 
+
+***
