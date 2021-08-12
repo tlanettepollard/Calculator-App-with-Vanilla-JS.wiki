@@ -42,15 +42,15 @@ Today I'm going through and adjusting the sizing on the calculator. I've been re
 I tried to research how to add a function to place commas in my input number. I wasn't understanding how to refactor my code to add the function, so I started a new script file. I followed a tutorial by Web Dev Simplified. 
 
 **Resources**
-[Build a Calculator with JavaScript Tutorial](https://www.youtube.com/watch?v=j59qQ7YWLxw)
-[Vanilla JavaScript Calculator](https://github.com/WebDevSimplified/Vanilla-JavaScript-Calculator/blob/master/index.html)
+*[Build a Calculator with JavaScript Tutorial](https://www.youtube.com/watch?v=j59qQ7YWLxw)
+*[Vanilla JavaScript Calculator](https://github.com/WebDevSimplified/Vanilla-JavaScript-Calculator/blob/master/index.html)
 
 ***
 ### 08/10/2021 
 My numbers were not showing up on the display. I found a solution on Stack Overflow. Initially, the display div was being set to the array for the buttons, not the innerHTML for the button. 
 
 **Resources**
-[Stack Overflow](https://stackoverflow.com/questions/53089348/javascript-dom-calculator-display-digits-on-a-screen)
+*[Stack Overflow](https://stackoverflow.com/questions/53089348/javascript-dom-calculator-display-digits-on-a-screen)
 
 ***
 ### 08/11/2021
